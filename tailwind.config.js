@@ -46,9 +46,9 @@ module.exports = {
         }
       },
       fontFamily: {
-        sans: ['SF-Compact-Rounded', 'Inter', 'system-ui', 'sans-serif'],
-        display: ['SF-Compact-Rounded', 'Poppins', 'system-ui', 'sans-serif'],
-        rounded: ['SF-Compact-Rounded', 'system-ui', 'sans-serif'],
+        primary: ["Raleway", "sans-serif"],
+        monts: ["Montserrat"],
+        jakarta: ["Plus Jakarta Sans"],
         sf: ["SF-Compact-Rounded", "Inter", "Segoe UI", "Arial", "sans-serif"],
       },
       animation: {

@@ -7,7 +7,7 @@ import Completed from "@/../app/assests/icons/completed.svg"
 
 export default function Simple() {
   return (
-    <div className='flex flex-col bg-gradient-to-br from-[#007AFF] to-[#004ED1] py-8 w-full h-full'>
+    <div className='flex flex-col bg-gradient-to-br from-[#007AFF] to-[#004ED1] py-8 w-full h-full font-sf'>
       <div className="flex flex-col gap-6 mx-auto px-5 w-full max-w-[1280px]">
         <div className="flex flex-col justify-center md:justify-start items-center md:items-start gap-[11px] w-full h-full">
           <div className="flex flex-col justify-center items-center mt-4">

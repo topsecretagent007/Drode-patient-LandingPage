@@ -16,10 +16,10 @@ export default function Home() {
     <main className="flex flex-col justify-center items-center w-full h-full min-h-screen">
       <Header />
       <Homepage />
-      <WhyDrode />
       <Foundation />
       <Vesting />
       <Comparison />
+      <WhyDrode />
       <Empowered />
       <Simple />
       <Covered />

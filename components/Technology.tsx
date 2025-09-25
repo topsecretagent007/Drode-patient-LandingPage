@@ -8,8 +8,8 @@ import { GoVerified } from "react-icons/go";
 
 export default function Technology() {
   return (
-    <div className='flex flex-col justify-center items-center gap-[23px] mx-auto px-5 pt-10 pb-10 md:pb-[100px] w-full max-w-[1280px] h-full'>
-      <div className="flex flex-col justify-center md:justify-start items-center md:items-start mb-1 w-full">
+    <div className='flex flex-col justify-center items-center mx-auto px-5 pt-20 pb-10 md:pb-[100px] border-b-[#00000007] border-b-[1px] w-full max-w-[1280px] h-full font-sf'>
+      <div className="flex flex-col justify-center items-center mb-1 w-full">
         <div className="inline-flex justify-center items-center bg-gradient-to-br from-[#37C7BA]/20 to-[#AC50EB]/20 px-3 rounded-full h-[25.5px] font-medium text-sm uppercase tracking-tighter">
           <span className="bg-clip-text bg-gradient-to-r from-[#37C7BA] via-[#AC50EB] to-[#F384E7] text-transparent text-clip">
             TECHNOLOGY HIGHLIGHT
@@ -18,9 +18,9 @@ export default function Technology() {
       </div>
 
       {/* Desktop/Tablet: single line */}
-      <div className="hidden md:flex flex-row justify-start items-end gap-2 w-full">
+      <div className="hidden md:flex flex-row justify-center items-center gap-2 w-full">
         <span className="font-medium text-[#161616] text-[36px] tracking-tighter">Built on</span>
-        <Image src={SolanaIcon} alt="SolanaIcon" className="flex flex-col mb-10 w-[72px] h-[72px]" width={72} height={72} />
+        <Image src={SolanaIcon} alt="SolanaIcon" className="flex flex-col w-[72px] h-[72px]" width={72} height={72} />
         <span className="font-medium text-[#161616] text-[36px] tracking-tighter">Solana Blockchain</span>
       </div>
 
@@ -36,8 +36,8 @@ export default function Technology() {
         </div>
       </div>
 
-      <div className="flex flex-row justify-center md:justify-start items-center md:items-start w-full">
-        <span className="max-w-[505px] text-[#161616]/50 text-xs md:text-sm text-center md:text-start">
+      <div className="flex flex-row justify-center items-center mb-10 w-full">
+        <span className="max-w-[505px] text-[#161616]/50 text-xs md:text-sm text-center">
           Built on Solana for fast, secure blockchain payments. Experience reliable transactions with low fees and high scalability.
         </span>
       </div>

@@ -109,16 +109,16 @@ const TraditionalHealthCoverageList = [
 
 export default function Comparison() {
   return (
-    <div className='flex flex-col justify-center items-center gap-[20px] md:gap-[40px] mx-auto px-5 pt-10 pb-10 md:pb-[100px] border-b-[#00000007] border-b-[1px] w-full max-w-[1280px] h-full'>
-      <div className="flex flex-col justify-center items-center md:mt-10 mb-5 w-full">
-        <div className="flex flex-col justify-center items-center bg-[#E28B00]/10 mx-auto rounded-full min-w-[185px] h-[25.5px] font-medium text-[#E28B00] text-sm uppercase tracking-tighter">
-          Feature comparison
-        </div>
-      </div>
+    <div className='flex flex-col justify-center items-center gap-[20px] md:gap-[40px] mx-auto px-5 py-10 md:py-[100px] border-b-[#00000007] border-b-[1px] w-full max-w-[1280px] h-full font-sf'>
 
-      <div className="flex flex-col justify-center items-center gap-[10px] w-full h-full">
+      <div className="flex flex-col justify-center items-center gap-[20px] w-full h-full">
+        <div className="flex flex-col justify-center items-center w-full">
+          <div className="flex flex-col justify-center items-center bg-[#E28B00]/10 mx-auto rounded-full min-w-[185px] h-[25.5px] font-medium text-[#E28B00] text-sm uppercase tracking-tighter">
+            Feature comparison
+          </div>
+        </div>
         <h2 className="font-semibold text-[32px] text-black text-center leading-[0.98] tracking-tighter">Complete Feature Comparison</h2>
-        <p className="text-[#161616]/50 text-sm text-center tracking-tighter">You&apos;re starting your journey to healthcare independence with zero deductible coverage.</p>
+        <p className="mx-auto w-full max-w-[450px] text-[#161616]/50 text-sm text-center tracking-tighter">You&apos;re starting your journey to healthcare independence with zero deductible coverage.</p>
       </div>
 
       <div className="flex flex-col justify-center items-start gap-5 w-full h-full">

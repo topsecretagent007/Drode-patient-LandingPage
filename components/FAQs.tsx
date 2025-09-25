@@ -5,7 +5,7 @@ import FAQsIcon from "@/../app/assests/icons/faqs.svg"
 
 export default function FAQs() {
   return (
-    <div id="faqs" className='flex flex-col justify-center items-center gap-[23px] mx-auto px-5 pt-10 pb-[100px] w-full max-w-[1280px] h-full'>
+    <div id="faqs" className='flex flex-col justify-center items-center gap-[23px] mx-auto px-5 pt-10 md:pt-20 pb-[100px] w-full max-w-[1280px] h-full font-sf'>
       <div className="flex md:flex-row flex-col justify-start items-start gap-8 md:gap-2 w-full h-full">
         <div className="flex flex-col md:justify-start items-center md:items-start gap-2 w-full max-w-[355px]">
           <div className="font-semibold text-[#161616] text-[36px] tracking-tighter">

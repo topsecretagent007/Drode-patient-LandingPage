@@ -1,6 +1,6 @@
 @font-face {
   font-family: 'SF-Compact-Rounded';
-  src: url('/fonts/sf-compact-rounded/sf-compact-rounded-thin.ttf') format('truetype');
+  src: url('assests/fonts/sf-compact-rounded/sf-compact-rounded-thin.ttf') format('truetype');
   font-weight: 100;
   font-style: normal;
   font-display: swap;
@@ -8,7 +8,7 @@
 
 @font-face {
   font-family: 'SF-Compact-Rounded';
-  src: url('/fonts/sf-compact-rounded/sf-compact-rounded-light.ttf') format('truetype');
+  src: url('assests/fonts/sf-compact-rounded/sf-compact-rounded-light.ttf') format('truetype');
   font-weight: 300;
   font-style: normal;
   font-display: swap;
@@ -16,7 +16,7 @@
 
 @font-face {
   font-family: 'SF-Compact-Rounded';
-  src: url('/fonts/sf-compact-rounded/sf-compact-rounded-medium.ttf') format('truetype');
+  src: url('assests/fonts/sf-compact-rounded/sf-compact-rounded-medium.ttf') format('truetype');
   font-weight: 400;
   font-style: normal;
   font-display: swap;
@@ -24,7 +24,7 @@
 
 @font-face {
   font-family: 'SF-Compact-Rounded';
-  src: url('/fonts/sf-compact-rounded/sf-compact-rounded-semibold.ttf') format('truetype');
+  src: url('assests/fonts/sf-compact-rounded/sf-compact-rounded-semibold.ttf') format('truetype');
   font-weight: 600;
   font-style: normal;
   font-display: swap;
@@ -32,7 +32,7 @@
 
 @font-face {
   font-family: 'SF-Compact-Rounded';
-  src: url('/fonts/sf-compact-rounded/sf-compact-rounded-bold.ttf') format('truetype');
+  src: url('assests/fonts/sf-compact-rounded/sf-compact-rounded-bold.ttf') format('truetype');
   font-weight: 700;
   font-style: normal;
   font-display: swap;
@@ -40,7 +40,7 @@
 
 @font-face {
   font-family: 'SF-Compact-Rounded';
-  src: url('/fonts/sf-compact-rounded/sf-compact-rounded-heavy.ttf') format('truetype');
+  src: url('assests/fonts/sf-compact-rounded/sf-compact-rounded-heavy.ttf') format('truetype');
   font-weight: 900;
   font-style: normal;
   font-display: swap;
@@ -53,7 +53,7 @@
 :root {
   /* Layout */
   --vh-100: calc(var(--vh, 1vh) * 100);
-  --font-primary: "SF-Compact-Rounded", "Inter", "Segoe UI", "Arial", "sans-serif";
+  --font-primary: "Raleway", "sans-serif";
 }
 
 input::-webkit-outer-spin-button,
@@ -115,7 +115,7 @@ input[type="number"] {
   }
   
   body {
-    font-family: 'SF-Compact-Rounded', 'Inter', system-ui, sans-serif;
+    font-family: 'SF-Compact-Rounded', 'Inter', 'Segoe UI', Arial, sans-serif;
     background-color: #ffffff;
   }
   
@@ -146,6 +146,12 @@ input[type="number"] {
   background-size: cover;
   background-position: center;
   background-repeat: no-repeat;
+}
+
+@media (max-width: 768px) {
+  .empowered-image {
+    display: none;
+  }
 }
 
 .footer-image {

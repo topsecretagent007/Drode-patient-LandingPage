@@ -4,7 +4,7 @@ import React from 'react'
 
 export default function Home() {
   return (
-    <div className='relative flex flex-col justify-center items-center bg-[#087BFF]/60 w-full h-full min-h-screen home-image'>
+    <div className='relative flex flex-col justify-center items-center bg-[#087BFF]/60 w-full h-full min-h-screen font-sf home-image'>
       {/* centered white glow */}
       <div className="top-1/2 left-1/2 absolute bg-white/95 blur-[120px] rounded-full w-full max-w-[700px] h-full max-h-[500px] -translate-x-1/2 -translate-y-1/2 pointer-events-none" />
 

@@ -11,7 +11,7 @@ export default function Footer() {
   }
 
   return (
-    <footer className="relative flex flex-col justify-center items-center py-[98px] md:py-[72px] w-full h-full footer-image">
+    <footer className="relative flex flex-col justify-center items-center py-[98px] md:py-[72px] w-full h-full font-sf footer-image">
       {/* Scroll to Top Button */}
       {/* <button
         onClick={scrollToTop}

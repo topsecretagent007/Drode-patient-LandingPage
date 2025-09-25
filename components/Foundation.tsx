@@ -9,7 +9,6 @@ import TraditionalCard from "@/../app/assests/images/traditional-card.png"
 import DrodeSaving from "@/../app/assests/icons/staking.svg"
 import ConfirmImg from "@/../app/assests/icons/confirm.svg"
 import DrodeSavingCard from "@/../app/assests/images/drode-saving-card.png"
-import LogoIcon from "@/../app/assests/icons/logo-icon.svg"
 
 const TraditionalList = [
   {
@@ -79,16 +78,15 @@ const DrodeSavingList = [
 
 export default function Foundation() {
   return (
-    <div className="relative flex flex-col w-full">
-      <Image src={LogoIcon} alt="LogoIcon" className="top-3 left-0 absolute w-[544px] h-[664px]" />
-      <div className='relative flex flex-col justify-center items-center gap-[20px] md:gap-[50px] mx-auto px-5 pb-[40px] md:pb-[100px] w-full max-w-[1280px] h-full object-cover overflow-hidden'>
-        <div className="flex flex-col justify-center items-center mt-10 mb-5 w-full">
-          <div className="flex flex-col justify-center items-center bg-[#E28B00]/10 mx-auto rounded-full min-w-[185px] h-[25.5px] font-medium text-[#E28B00] text-sm uppercase">
-            Disruptive by brand
-          </div>
-        </div>
+    <div className="relative flex flex-col w-full font-sf">
+      <div className='relative flex flex-col justify-center items-center gap-[20px] md:gap-[50px] mx-auto px-5 pb-[40px] md:pb-[100px] border-b-[#00000007] border-b-[1px] w-full max-w-[1280px] h-full object-cover overflow-hidden'>
 
-        <div className="flex flex-col justify-center items-center gap-5 w-full">
+        <div className="flex flex-col justify-center items-center gap-2 w-full">
+          <div className="flex flex-col justify-center items-center w-full">
+            <div className="flex flex-col justify-center items-center bg-[#E28B00]/10 mx-auto rounded-full min-w-[185px] h-[25.5px] font-medium text-[#E28B00] text-sm uppercase">
+              Disruptive by brand
+            </div>
+          </div>
           <div className="flex md:flex-row flex-col justify-center items-center gap-1 w-full">
             <div className="w-[380px] font-medium text-[#161616] text-[32px] md:text-[36px] text-center md:text-end tracking-tighter">DRODE Foundation</div>
             <span className="px-2 text-[#161616]/50 md:text-base text-lg tracking-tighter">vs</span>
@@ -104,7 +102,7 @@ export default function Foundation() {
         </div>
 
         <div className="flex md:flex-row flex-col justify-center items-center gap-10 md:gap-4 mt-11 w-full h-full">
-          <div className="relative flex flex-col justify-start items-start gap-4 bg-[#FBFBFB] p-4 rounded-[12px] w-full max-w-[540px] h-full">
+          <div className="z-10 relative flex flex-col justify-start items-start gap-4 bg-[#FBFBFB] p-4 rounded-[12px] w-full max-w-[540px] h-full">
             <div className="flex flex-col justify-start items-start gap-3">
               <Image src={TraditionalImg} alt="Traditional" className="w-[68px] h-[47px]" />
               <p className="font-semibold text-black text-lg">Traditional Insurance</p>
@@ -122,7 +120,7 @@ export default function Foundation() {
                 </div>
               ))}
             </div>
-            <Image src={TraditionalCard} alt="TraditionalCard" className="-top-16 -right-24 md:-right-28 absolute w-full max-w-[300px]" />
+            <Image src={TraditionalCard} alt="TraditionalCard" className="-top-16 -right-24 md:-right-24 absolute w-full max-w-[300px]" />
           </div>
 
           <div className="relative flex flex-col justify-start items-start gap-4 bg-[#FBFBFB] p-4 border-[#02D208] border-[2px] rounded-[12px] w-full max-w-[540px] h-full">

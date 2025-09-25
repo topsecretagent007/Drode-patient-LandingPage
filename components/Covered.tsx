@@ -9,17 +9,18 @@ import Vector2Icon from "@/../app/assests/icons/vector2.svg"
 
 export default function Covered() {
   return (
-    <div className='flex flex-col justify-center items-center gap-[30px] md:gap-[65px] mx-auto px-5 pt-[42px] pb-[50px] md:pb-[100px] border-b-[#00000007] border-b-[1px] w-full max-w-[1280px]'>
-      <div className="flex flex-col justify-center md:justify-start items-center md:items-start mb-1 w-full">
-        <div className="flex flex-col justify-center items-center bg-[#E28B00]/10 rounded-full min-w-[185px] h-[25.5px] font-medium text-[#E28B00] text-sm uppercase tracking-tighter">
-          Disruptive by brand
-        </div>
-      </div>
+    <div className='flex flex-col justify-center items-center mx-auto px-5 py-[50px] md:py-[100px] pt-[42px] border-b-[#00000007] border-b-[1px] w-full max-w-[1280px] font-sf'>
 
-      <div className="flex flex-col justify-center md:justify-start items-center md:items-start gap-2 w-full">
-        <p className="font-medium text-[#161616] text-[36px] text-center md:text-start leading-[0.98] tracking-tighter">We&apos;ve Got You Covered!</p>
-        <span className="text-[#161616]/50 text-xs md:text-sm text-center md:text-start">
-          Consistent use of medical services over 3 years unlocks a benefit—if your medical bills exceed $10,000 USD, we&apos;ll cover it for you.
+      <div className="flex flex-col justify-center items-center gap-4 mb-10 w-full">
+        <div className="flex flex-col justify-center items-center w-full">
+          <div className="flex flex-col justify-center items-center bg-[#E28B00]/10 rounded-full min-w-[185px] h-[25.5px] font-medium text-[#E28B00] text-sm uppercase tracking-tighter">
+            Disruptive by brand
+          </div>
+        </div>
+        <p className="font-medium text-[#161616] text-[36px] text-center leading-[0.98] tracking-tighter">We&apos;ve Got You Covered!</p>
+        <span className="text-[#161616]/50 text-xs md:text-sm text-center">
+          Consistent contribution to your DRODE healthcare funds over 3 consecutive years, unlocks a benefit –<br />
+          if your medical bills exceed $10,000 USD, <strong className='text-[#02D208]'>we&apos;ll cover it for you.</strong>
         </span>
         <div className="flex flex-col justify-center items-center bg-gradient-to-br from-[#007AFF] to-[#0055D9] mt-[14px] rounded-full w-[144px] h-9 font-semibold text-white text-base cursor-pointer">Get Started</div>
       </div>
